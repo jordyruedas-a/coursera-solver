@@ -1,0 +1,47 @@
+{
+  "manifest_version": 2,
+  "name": "Coursera Auto Solver",
+  "version": "1.0.0",
+  "description": "An AI-powered extension to instantly auto-complete Coursera videos, readings, and automatically solve quizzes.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "coursera-auto-solver@example.com",
+      "strict_min_version": "109.0"
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.coursera.org/learn/*"],
+      "js": ["content.js"]
+    },
+    {
+      "run_at": "document_start",
+      "matches": ["*://*.coursera.org/learn/*"],
+      "js": ["intercept.js"]
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.svg",
+    "32": "icons/icon32.svg",
+    "48": "icons/icon48.svg",
+    "128": "icons/icon128.svg"
+  },
+  "browser_action": {
+    "default_popup": "popup.html",
+    "default_title": "Coursera Auto Solver",
+    "default_icon": {
+      "16": "icons/icon16.svg",
+      "32": "icons/icon32.svg",
+      "48": "icons/icon48.svg",
+      "128": "icons/icon128.svg"
+    }
+  }
+}
