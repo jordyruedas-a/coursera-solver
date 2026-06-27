@@ -103,7 +103,7 @@ The extension uses the **Google Gemini API** for intelligent quiz solving. It:
 
 For updates, issues, and contributions, visit the official repository:
 
-**[GitHub Repository](https://github.com/jordyruedas-a/coursera-assigment-solver)**
+**[GitHub Repository](https://github.com/jordyruedas-a/coursera-solver)**
 
 ---
 
