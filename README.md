@@ -16,6 +16,15 @@ By using this open-source software, you agree that you are taking full responsib
 
 **A lightweight Firefox Extension to automate and help you navigate your Coursera courses with ease.**
 
+
+<!-- demo -->
+## Así se ve
+
+<p align="center"><img src="docs/media/01-popup.png" alt="Menú de la extensión Auto Solver" width="320"></p>
+
+El menú reúne las tres funciones: guardar tu clave de Gemini (opcional), **Solve Current Quiz** / **Copy Questions Only** y **Complete Materials**.
+<!-- /demo -->
+
 ## ✨ Features
 
 - **⚡ Media Auto-Completer:** Instantly mark all videos, readings, and supplements as complete in the background. No API key or setup required!
