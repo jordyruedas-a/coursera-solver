@@ -108,3 +108,65 @@ For updates, issues, and contributions, visit the official repository:
 ---
 
 Creado por [JR](https://github.com/jordyruedas-a)
+
+<!-- instalador -->
+## Instalación en una PC nueva (sin Claude ni nada previo)
+
+1. Descarga el repositorio (`Code` → `Download ZIP`, descomprime) o clónalo con `git clone`.
+2. Haz doble clic en **`Instalar.bat`**.
+3. Espera a que termine: prepara el entorno (Python/Node y librerías si hacen falta) y deja el proyecto listo para usarse.
+
+Si algo falla, el instalador copia solo un **diagnóstico** al portapapeles (versión, sistema y registro de la instalación, sin datos personales). Pégalo en el chat para que te ayuden. El registro completo queda en `instalacion.log`.
+
+Requisitos: Windows 10/11 con internet. Todo lo demás lo instala el propio `Instalar.bat` (usa `winget`).
+
+<!-- readme-completo -->
+
+## Cómo funciona (diagrama)
+
+```mermaid
+flowchart LR
+  A[Pagina Coursera] --> B[content script]
+  B --> C[Modelo de IA con tu API key]
+  C --> D[Respuesta sugerida]
+```
+
+## Estructura del repositorio
+
+```text
+├── coursera-assignment-solver-master/
+│   ├── assets/
+│   ├── icons/
+│   ├── .gitignore
+│   ├── background.js
+│   ├── content.js
+│   ├── intercept.js
+│   ├── manifest.json
+│   ├── popup.html
+│   ├── popup.js
+│   ├── README.md
+│   └── skills-lock.json
+├── .gitignore
+├── coursera-assignment-solver-master.xpi
+├── Instalar.bat
+├── LICENSE
+└── README.md
+```
+
+## Pruebas
+
+Prueba manual en un curso propio.
+
+## Solución de problemas
+
+- Si `Instalar.bat` falla, pega en el chat el diagnóstico que quedó en el portapapeles (o abre `instalacion.log`).
+- Vuelve a ejecutar `Instalar.bat`: es seguro repetirlo, no duplica nada.
+- Necesitas tu propia API key configurada en la extensión.
+
+## Diagnóstico
+
+El instalador guarda un registro en `instalacion.log` (versión de Windows, pasos y errores) y, si algo falla, lo copia al portapapeles listo para pegar. No incluye contraseñas ni datos personales.
+
+## Licencia
+
+MIT, ver [`LICENSE`](LICENSE).
